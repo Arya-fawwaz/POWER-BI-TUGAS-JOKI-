@@ -1,0 +1,96 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pratinjau dashboard Power BI Kinerja Ritel 2024–2025 dan berkas PBIX Kelompok 1.">
+  <title>Kinerja Ritel 2024–2025 | Kelompok 1</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 16px/1.5 system-ui, sans-serif;
+      color: #142833;
+      background: #edf3f3;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { color: #fff; background: #102f38; }
+    .wrap { width: min(100% - 2rem, 1200px); margin: auto; }
+    .heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      padding-block: clamp(1.5rem, 4vw, 3rem);
+    }
+    h1 { font-size: clamp(1.75rem, 4vw, 3rem); line-height: 1.1; margin: 0; }
+    .description { margin: .6rem 0 0; color: #bce6e0; }
+    .download {
+      display: inline-block;
+      padding: .66rem .95rem;
+      border-radius: .55rem;
+      background: #d3f3eb;
+      color: #102f38;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .download:hover { background: #fff; }
+    main { padding-block: 1.4rem 2rem; }
+    .note { margin: 0 0 1rem; color: #39535c; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .85rem; }
+    .tab {
+      padding: .53rem .8rem;
+      background: #fff;
+      border: 1px solid #c4d7d4;
+      border-radius: .55rem;
+      color: inherit;
+      font: inherit;
+      text-decoration: none;
+    }
+    .tab[aria-current="true"] {
+      color: #fff;
+      background: #006b67;
+      border-color: #006b67;
+    }
+    :focus-visible { outline: 3px solid #c77932; outline-offset: 3px; }
+    figure { margin: 0; }
+    .preview {
+      display: block;
+      border-radius: .65rem;
+      overflow: hidden;
+      border: 1px solid #c4d7d4;
+      background: #fff;
+    }
+    .preview img { display: block; width: 100%; height: auto; }
+    figcaption { margin-top: .55rem; font-size: .94rem; color: #39535c; }
+  </style>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap heading">
+      <div>
+        <h1>Kinerja Ritel 2024–2025</h1>
+        <p class="description">Dashboard Power BI Kelompok 1</p>
+      </div>
+      <a class="download" href="dashboard-kinerja-ritel.pbix" download>Unduh PBIX</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="note">Pratinjau empat halaman laporan tersedia tanpa login. Untuk menggunakan filter interaktif, buka berkas PBIX di Power BI Desktop.</p>
+    <nav aria-label="Halaman dashboard">
+      <a class="tab" href="assets/ringkasan.png" aria-current="true">Ringkasan</a>
+      <a class="tab" href="assets/penjualan.png">Penjualan</a>
+      <a class="tab" href="assets/penerimaan.png">Penerimaan</a>
+      <a class="tab" href="assets/kualitas.png">Kualitas Data</a>
+    </nav>
+    <figure>
+      <a class="preview" id="open-preview" href="assets/ringkasan.png" aria-label="Buka gambar dashboard ukuran penuh">
+        <img id="dashboard-preview" src="assets/ringkasan.png" width="1076" height="672" alt="Tangkapan layar halaman Ringkasan di Power BI">
+      </a>
+      <figcaption id="preview-caption" aria-live="polite">Ringkasan · Klik gambar untuk membuka ukuran penuh.</figcaption>
+    </figure>
+  </main>
+</body>
+</html>
